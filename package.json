@@ -1,5 +1,5 @@
 {
-  "name": "@chatmcp/mcp-server-flomo",
+  "name": "@iflow-mcp/mcp-server-flomo",
   "version": "0.0.1",
   "description": "write notes to flomo.",
   "private": false,
